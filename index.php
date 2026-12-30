@@ -22,11 +22,10 @@ $movies = $pdo->query('SELECT * FROM exam_movies')->fetchAll();
 </head>
 <body>
     <h1>movies</h1>
-    <a href="add.php">Add</a>
     
     <form method="post">
         <label>movieName: <input type="text" name="movieName" required></label>
-        <label>rating: <input type="decimal" name="rating" required></label>
+        <label>rating: <input type="number" step="0.1" name="rating" required></label>
         <button type="submit">Add</button>
     </form>
 

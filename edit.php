@@ -33,7 +33,7 @@ if (!$movie) {
     <form method="post">
         <input type="hidden" name="movieID" value="<?= htmlspecialchars((string) ($movie['movieID'] ?? ''), ENT_QUOTES, 'UTF-8') ?>">
         <label>movieName: <input type="text" name="movieName" value="<?= htmlspecialchars((string) ($movie['movieName'] ?? ''), ENT_QUOTES, 'UTF-8') ?>" required></label>
-        <label>rating: <input type="text" name="rating" value="<?= htmlspecialchars((string) ($movie['rating'] ?? ''), ENT_QUOTES, 'UTF-8') ?>" required></label>
+        <label>rating: <input type="number" step="0.1" name="rating" value="<?= htmlspecialchars((string) ($movie['rating'] ?? ''), ENT_QUOTES, 'UTF-8') ?>" required></label>
         <button type="submit">Save</button>
     </form>
 
